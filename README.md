@@ -20,14 +20,11 @@ This project aims to provide a simple application where users can retrieve song 
 - **RAG-based Retrieval:** Retrieves relevant lyric segments to provide context-based answers.
 - **Interactive Interface:** Built using Streamlit.
 
-### Application Interface
-![Application Interface](screenshots/app_interface.png)
 
-### Extracted Lyrics
-![Extracted Lyrics](screenshots/lyrics.png)
+![Application Interface](img1.png)
 
-### Song Meaning and Question Answering
-![Song Meaning and Question Answering](screenshots/song_meaning_and_answer.png)
+![Extracted Lyrics](img2.png)
+
 
 ## Technologies Used
 
